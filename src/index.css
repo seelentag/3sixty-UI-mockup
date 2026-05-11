@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: #0d0d0f;
+  --color-bg-panel: #141417;
+  --color-bg-card: #1c1c21;
+
+  --color-border-subtle: #2a2a30;
+  --color-border-focus: #3d3d46;
+
+  --color-text-main: #f0f0f2;
+  --color-text-muted: #6b6b78;
+
+  /* Primary accent: crisp white for active/selected states */
+  --color-accent-white: #ffffff;
+
+  /* Functional colors — used sparingly for status/coding only */
+  --color-accent-green: #22c55e;
+  --color-accent-amber: #f59e0b;
+  --color-accent-orange: #fb923c;
+  --color-accent-red: #ef4444;
+  --color-accent-blue: #60a5fa;
+  --color-accent-purple: #a78bfa;
+  --color-accent-cyan: #22d3ee;
+
+  /* Truck color coding — supports up to 4 trucks */
+  --color-truck1: #22c55e;
+  --color-truck2: #f59e0b;
+  --color-truck3: #60a5fa;
+  --color-truck4: #a78bfa;
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-main);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border-subtle); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-border-focus); }

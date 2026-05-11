@@ -1,0 +1,648 @@
+{
+  "customers": [
+    {
+      "id": "c1",
+      "name": "Acme Corp",
+      "contactName": "John Doe",
+      "phone": "555-0101",
+      "email": "ops@acmecorp.com",
+      "address": "123 Business Rd, Suite 100",
+      "isGrandfathered": true,
+      "requiresCallback": false,
+      "lastServiceDate": "2026-02-15",
+      "notes": "Large commercial building.",
+      "referralCode": "ACME50",
+      "creditBalance": 50,
+      "sites": [
+        { "id": "s_c1_1", "customerId": "c1", "label": "HQ Tower",     "address": "123 Business Rd, Suite 100", "gateCode": "9911", "hazards": "12-story; requires boom lift on north face.", "parkingNotes": "Loading dock B." },
+        { "id": "s_c1_2", "customerId": "c1", "label": "Annex Building","address": "129 Business Rd",            "gateCode": "9911", "parkingNotes": "Visitor lot front." }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Jane Smith",
+      "contactName": "Jane Smith",
+      "phone": "555-0102",
+      "address": "456 Residential Ln",
+      "isGrandfathered": false,
+      "requiresCallback": true,
+      "callbackNote": "Last appt had a call back for water spots.",
+      "lastServiceDate": "2026-03-10",
+      "notes": "Gate code: 1234",
+      "referralCode": "JANE25",
+      "creditBalance": 0
+    },
+    {
+      "id": "c3",
+      "name": "TechFlow Inc",
+      "contactName": "Alice Johnson",
+      "phone": "555-0103",
+      "address": "789 Innovation Pkwy",
+      "isGrandfathered": false,
+      "requiresCallback": false,
+      "lastServiceDate": "2025-11-20",
+      "notes": "High security, requires ID badges.",
+      "referralCode": "TECHF",
+      "creditBalance": 100
+    },
+    {
+      "id": "c4",
+      "name": "Global Logistics",
+      "contactName": "Robert Chen",
+      "phone": "555-0104",
+      "address": "321 Shipping Blvd",
+      "isGrandfathered": true,
+      "requiresCallback": false,
+      "lastServiceDate": "2026-01-05",
+      "notes": "Warehouse exterior only.",
+      "referralCode": "GLOBA",
+      "creditBalance": 25
+    },
+    {
+      "id": "c5",
+      "name": "Sunrise Apartments",
+      "contactName": "Maria Garcia",
+      "phone": "555-0105",
+      "address": "555 Sunset Way",
+      "isGrandfathered": false,
+      "requiresCallback": false,
+      "lastServiceDate": "2025-09-12",
+      "notes": "3-story residential complex.",
+      "referralCode": "SUNRI",
+      "creditBalance": 0
+    },
+    {
+      "id": "c6",
+      "name": "Oak Wood Cafe",
+      "contactName": "Tom Baker",
+      "phone": "555-0106",
+      "address": "888 Main St",
+      "isGrandfathered": false,
+      "requiresCallback": true,
+      "callbackNote": "Ensure tables are moved before spraying.",
+      "lastServiceDate": "2026-03-25",
+      "notes": "Weekly patio cleaning.",
+      "referralCode": "OAKWO",
+      "creditBalance": 15
+    },
+    {
+      "id": "c7",
+      "name": "David Miller",
+      "contactName": "David Miller",
+      "phone": "555-0107",
+      "address": "902 Pine Dr",
+      "isGrandfathered": false,
+      "requiresCallback": false,
+      "lastServiceDate": "2024-05-18",
+      "notes": "Watch out for dog in backyard.",
+      "referralCode": "DAVID",
+      "creditBalance": 0
+    },
+    {
+      "id": "c8",
+      "name": "City Center Mall",
+      "contactName": "Lisa Wong",
+      "phone": "555-0108",
+      "email": "lisa@citycenter.com",
+      "address": "100 Retail Sq",
+      "isGrandfathered": true,
+      "requiresCallback": false,
+      "lastServiceDate": "2026-02-28",
+      "notes": "Must complete before 9 AM opening.",
+      "referralCode": "CITYC",
+      "creditBalance": 200,
+      "sites": [
+        { "id": "s_c8_1", "customerId": "c8", "label": "North Entrance", "address": "100 Retail Sq",      "hazards": "Skylights overhead; harness required." },
+        { "id": "s_c8_2", "customerId": "c8", "label": "South Entrance", "address": "100 Retail Sq Bldg B", "parkingNotes": "Service elevator code 4421." },
+        { "id": "s_c8_3", "customerId": "c8", "label": "Food Court",     "address": "100 Retail Sq Bldg C", "hazards": "High traffic during open hours." }
+      ]
+    },
+    {
+      "id": "c9",
+      "name": "Dr. Smith Clinic",
+      "contactName": "Kevin Patel",
+      "phone": "555-0109",
+      "address": "404 Medical Ct",
+      "isGrandfathered": false,
+      "requiresCallback": false,
+      "lastServiceDate": "2026-03-15",
+      "notes": "Interior and exterior full detail.",
+      "referralCode": "CLINI",
+      "creditBalance": 0
+    },
+    {
+      "id": "c10",
+      "name": "Blue Sky Homes",
+      "contactName": "Sarah Jenkins",
+      "phone": "555-0110",
+      "address": "777 Horizon Ave",
+      "isGrandfathered": false,
+      "requiresCallback": false,
+      "lastServiceDate": "2025-12-10",
+      "notes": "New construction final clean.",
+      "referralCode": "BLUES",
+      "creditBalance": 50
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j1",
+      "customerId": "c1",
+      "status": "Lead",
+      "title": "Spring Cleaning",
+      "date": "2026-04-10",
+      "estimatedTime": 120,
+      "actualTime": null,
+      "estimatedDriveTime": 30,
+      "actualDriveTime": null,
+      "price": 450,
+      "assignedTo": null,
+      "type": "Flexible",
+      "notes": "Client requested extra attention to lobby windows.",
+      "communications": [
+        { "type": "sms", "direction": "outbound", "timestamp": "2026-04-01T10:00:00Z", "content": "Hi Acme Corp, here is your quote for Spring Cleaning." },
+        { "type": "email", "direction": "inbound", "timestamp": "2026-04-02T14:30:00Z", "content": "Quote looks good, let's schedule for the 10th." }
+      ]
+    },
+    {
+      "id": "j2",
+      "customerId": "c2",
+      "status": "Scheduled",
+      "title": "Exterior Only",
+      "date": "2026-04-05",
+      "scheduledTime": "08:00",
+      "estimatedTime": 60,
+      "actualTime": null,
+      "estimatedDriveTime": 15,
+      "actualDriveTime": null,
+      "price": 150,
+      "assignedTo": "e1",
+      "type": "Time-Sensitive",
+      "notes": "Gate code needed for entry.",
+      "communications": [
+        { "type": "sms", "direction": "outbound", "timestamp": "2026-04-04T08:00:00Z", "content": "Reminder: 3Sixty Window Washing will be at your property tomorrow at 9 AM." },
+        { "type": "sms", "direction": "inbound", "timestamp": "2026-04-04T08:05:00Z", "content": "Thanks, gate code is still 1234." }
+      ]
+    },
+    {
+      "id": "j3",
+      "customerId": "c3",
+      "status": "Quote",
+      "title": "TechFlow Annual Deep Clean",
+      "date": "2026-04-12",
+      "estimatedTime": 240,
+      "actualTime": null,
+      "estimatedDriveTime": 40,
+      "actualDriveTime": null,
+      "price": 850,
+      "assignedTo": null,
+      "type": "Flexible",
+      "notes": "Needs approval from facility manager.",
+      "communications": []
+    },
+    {
+      "id": "j4",
+      "customerId": "c4",
+      "status": "Approved",
+      "title": "Warehouse Facade",
+      "date": "2026-04-15",
+      "estimatedTime": 180,
+      "actualTime": null,
+      "estimatedDriveTime": 25,
+      "actualDriveTime": null,
+      "price": 500,
+      "assignedTo": null,
+      "type": "Flexible",
+      "notes": "Bring boom lift.",
+      "communications": []
+    },
+    {
+      "id": "j5",
+      "customerId": "c5",
+      "status": "Scheduled",
+      "title": "Apartment Complex Detail",
+      "date": "2026-04-08",
+      "scheduledTime": "09:30",
+      "estimatedTime": 360,
+      "actualTime": null,
+      "estimatedDriveTime": 45,
+      "actualDriveTime": null,
+      "price": 1200,
+      "assignedTo": "e2",
+      "type": "Flexible",
+      "notes": "Start at building A and work towards C.",
+      "communications": []
+    },
+    {
+      "id": "j6",
+      "customerId": "c6",
+      "status": "Serviced",
+      "title": "Cafe Weekly Wash",
+      "date": "2026-04-01",
+      "scheduledTime": "07:00",
+      "estimatedTime": 45,
+      "actualTime": 50,
+      "estimatedDriveTime": 10,
+      "actualDriveTime": 12,
+      "price": 85,
+      "assignedTo": "e3",
+      "type": "Time-Sensitive",
+      "notes": "Completed before opening. Patio looked great.",
+      "communications": [],
+      "tags": ["upsell"],
+      "photos": [
+        { "id": "p_j6_1", "url": "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80", "kind": "before", "caption": "Patio windows pre-clean" },
+        { "id": "p_j6_2", "url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80", "kind": "after",  "caption": "After scrub & squeegee" }
+      ]
+    },
+    {
+      "id": "j7",
+      "customerId": "c7",
+      "status": "Payment Sent",
+      "title": "Residential Full Clean",
+      "date": "2026-03-28",
+      "scheduledTime": "13:00",
+      "estimatedTime": 90,
+      "actualTime": 85,
+      "estimatedDriveTime": 20,
+      "actualDriveTime": 22,
+      "price": 220,
+      "assignedTo": "e1",
+      "type": "Flexible",
+      "notes": "Customer was very happy. Left dog inside.",
+      "communications": [],
+      "tags": ["vip"],
+      "photos": [
+        { "id": "p_j7_1", "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80", "kind": "site", "caption": "Two-story residential, west face" },
+        { "id": "p_j7_2", "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&q=80", "kind": "after", "caption": "Spotless after final pass" }
+      ]
+    },
+    {
+      "id": "j8",
+      "customerId": "c8",
+      "status": "Payment Received",
+      "title": "Mall Entrances",
+      "date": "2026-03-20",
+      "scheduledTime": "06:00",
+      "estimatedTime": 180,
+      "actualTime": 175,
+      "estimatedDriveTime": 35,
+      "actualDriveTime": 30,
+      "price": 600,
+      "assignedTo": "e2",
+      "type": "Time-Sensitive",
+      "notes": "Used water fed pole on east entrance.",
+      "communications": [],
+      "tags": ["highrise", "boomlift"],
+      "photos": [
+        { "id": "p_j8_1", "url": "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80", "kind": "before" },
+        { "id": "p_j8_2", "url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80", "kind": "after" },
+        { "id": "p_j8_3", "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80", "kind": "after", "caption": "East entrance interior" }
+      ]
+    },
+    {
+      "id": "j9",
+      "customerId": "c9",
+      "status": "Exceptions",
+      "title": "Clinic Full Detail",
+      "date": "2026-04-02",
+      "scheduledTime": "08:30",
+      "estimatedTime": 150,
+      "actualTime": null,
+      "estimatedDriveTime": 25,
+      "actualDriveTime": null,
+      "price": 350,
+      "assignedTo": "e3",
+      "type": "Time-Sensitive",
+      "notes": "Customer cancelled at door. Rescheduling pending.",
+      "communications": [
+        { "type": "sms", "direction": "inbound", "timestamp": "2026-04-02T08:30:00Z", "content": "Sorry, we have an emergency and need to reschedule." }
+      ]
+    },
+    {
+      "id": "j10",
+      "customerId": "c10",
+      "status": "Scheduled",
+      "title": "New Build Final",
+      "date": "2026-04-08",
+      "scheduledTime": "10:00",
+      "estimatedTime": 240,
+      "actualTime": null,
+      "estimatedDriveTime": 50,
+      "actualDriveTime": null,
+      "price": 750,
+      "assignedTo": "e4",
+      "type": "Flexible",
+      "notes": "Lots of sticker residue.",
+      "communications": []
+    },
+    {
+      "id": "j11",
+      "customerId": "c1",
+      "status": "Scheduled",
+      "title": "Acme Quarterly Service",
+      "date": "2026-04-08",
+      "scheduledTime": "11:00",
+      "estimatedTime": 120,
+      "actualTime": null,
+      "estimatedDriveTime": 30,
+      "actualDriveTime": null,
+      "price": 450,
+      "assignedTo": "e1",
+      "type": "Flexible",
+      "notes": "",
+      "communications": []
+    },
+    {
+      "id": "j12",
+      "customerId": "c3",
+      "status": "Scheduled",
+      "title": "TechFlow Interior Touchup",
+      "date": "2026-04-08",
+      "scheduledTime": "13:00",
+      "estimatedTime": 60,
+      "actualTime": null,
+      "estimatedDriveTime": 40,
+      "actualDriveTime": null,
+      "price": 180,
+      "assignedTo": "e2",
+      "type": "Time-Sensitive",
+      "notes": "Must happen during lunch break.",
+      "communications": []
+    },
+    {
+      "id": "j13",
+      "customerId": "c4",
+      "status": "Quote",
+      "title": "Logistics Hub B",
+      "date": "2026-04-20",
+      "estimatedTime": 300,
+      "actualTime": null,
+      "estimatedDriveTime": 40,
+      "actualDriveTime": null,
+      "price": 1100,
+      "assignedTo": null,
+      "type": "Flexible",
+      "notes": "Awaiting PO from corporate.",
+      "communications": []
+    },
+    {
+      "id": "j14",
+      "customerId": "c6",
+      "status": "Scheduled",
+      "title": "Cafe Weekly Wash",
+      "date": "2026-04-08",
+      "scheduledTime": "14:30",
+      "estimatedTime": 45,
+      "actualTime": null,
+      "estimatedDriveTime": 10,
+      "actualDriveTime": null,
+      "price": 85,
+      "assignedTo": "e3",
+      "type": "Time-Sensitive",
+      "notes": "",
+      "communications": []
+    },
+    {
+      "id": "j15",
+      "customerId": "c8",
+      "status": "Lead",
+      "title": "Mall Skylights",
+      "date": "2026-04-25",
+      "estimatedTime": 240,
+      "actualTime": null,
+      "estimatedDriveTime": 35,
+      "actualDriveTime": null,
+      "price": 800,
+      "assignedTo": null,
+      "type": "Flexible",
+      "notes": "Need to inspect roof access first.",
+      "communications": []
+    }
+  ],
+  "contracts": [
+    {
+      "id": "con1",
+      "customerId": "c1",
+      "title": "Quarterly Maintenance",
+      "frequency": "Quarterly",
+      "value": 1800,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "status": "Active",
+      "nextRunDate": "2026-04-15"
+    },
+    {
+      "id": "con2",
+      "customerId": "c6",
+      "title": "Cafe Weekly Plan",
+      "frequency": "Weekly",
+      "value": 4420,
+      "startDate": "2026-02-01",
+      "endDate": "2027-01-31",
+      "status": "Active",
+      "nextRunDate": "2026-04-15"
+    },
+    {
+      "id": "con3",
+      "customerId": "c8",
+      "title": "Mall Common Areas",
+      "frequency": "Monthly",
+      "value": 7200,
+      "startDate": "2025-06-01",
+      "endDate": "2026-05-31",
+      "status": "Active",
+      "nextRunDate": "2026-04-28"
+    },
+    {
+      "id": "con4",
+      "customerId": "c4",
+      "title": "Warehouse Logistics Pack",
+      "frequency": "Bi-Annual",
+      "value": 1000,
+      "startDate": "2026-01-15",
+      "endDate": "2026-12-15",
+      "status": "Inactive"
+    }
+  ],
+  "employees": [
+    {
+      "id": "e1",
+      "name": "Mike Tech",
+      "role": "Technician",
+      "avatar": "https://i.pravatar.cc/150?u=mike",
+      "phone": "555-0201",
+      "hireDate": "2024-06-15",
+      "status": "Active",
+      "commissionRate": 0.5
+    },
+    {
+      "id": "e2",
+      "name": "Sarah Field",
+      "role": "Technician",
+      "avatar": "https://i.pravatar.cc/150?u=sarah",
+      "phone": "555-0202",
+      "hireDate": "2023-01-10",
+      "status": "Active",
+      "commissionRate": 0.55
+    },
+    {
+      "id": "e3",
+      "name": "Alex Field",
+      "role": "Technician",
+      "avatar": "https://i.pravatar.cc/150?u=alex",
+      "phone": "555-0203",
+      "hireDate": "2025-03-20",
+      "status": "Active",
+      "commissionRate": 0.45
+    },
+    {
+      "id": "e4",
+      "name": "Ben Driver",
+      "role": "Technician",
+      "avatar": "https://i.pravatar.cc/150?u=ben",
+      "phone": "555-0204",
+      "hireDate": "2025-08-01",
+      "status": "Active",
+      "commissionRate": 0.45
+    }
+  ],
+  "vans": [
+    {
+      "id": "v1",
+      "name": "Truck 1",
+      "plate": "ABC-1234",
+      "assignedTo": "e1",
+      "status": "Operational",
+      "lastMaintenance": "2026-03-01"
+    },
+    {
+      "id": "v2",
+      "name": "Truck 2",
+      "plate": "XYZ-9876",
+      "assignedTo": "e2",
+      "status": "In Shop",
+      "lastMaintenance": "2026-04-01"
+    },
+    {
+      "id": "v3",
+      "name": "Van 3 (Sprinter)",
+      "plate": "LMN-4567",
+      "assignedTo": "e3",
+      "status": "Operational",
+      "lastMaintenance": "2026-02-15"
+    },
+    {
+      "id": "v4",
+      "name": "Van 4 (Transit)",
+      "plate": "PQR-3321",
+      "assignedTo": "e4",
+      "status": "Operational",
+      "lastMaintenance": "2026-01-20"
+    }
+  ],
+  "services": [
+    {
+      "id": "s1",
+      "name": "Exterior Window Cleaning",
+      "basePrice": 150,
+      "estimatedDuration": 60,
+      "category": "Standard"
+    },
+    {
+      "id": "s2",
+      "name": "Full Service (Int/Ext)",
+      "basePrice": 250,
+      "estimatedDuration": 120,
+      "category": "Premium"
+    },
+    {
+      "id": "s3",
+      "name": "Skylight Cleaning",
+      "basePrice": 75,
+      "estimatedDuration": 30,
+      "category": "Add-on"
+    },
+    {
+      "id": "s4",
+      "name": "Solar Panel Wash",
+      "basePrice": 100,
+      "estimatedDuration": 45,
+      "category": "Add-on"
+    },
+    {
+      "id": "s5",
+      "name": "Commercial Deep Clean",
+      "basePrice": 500,
+      "estimatedDuration": 240,
+      "category": "Commercial"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv1",
+      "jobId": "j1",
+      "customerId": "c1",
+      "amount": 450,
+      "issueDate": "2026-04-10",
+      "dueDate": "2026-05-10",
+      "status": "Sent"
+    },
+    {
+      "id": "inv2",
+      "jobId": "j2",
+      "customerId": "c2",
+      "amount": 150,
+      "issueDate": "2026-04-05",
+      "dueDate": "2026-04-19",
+      "status": "Paid"
+    },
+    {
+      "id": "inv3",
+      "jobId": "j6",
+      "customerId": "c6",
+      "amount": 85,
+      "issueDate": "2026-04-01",
+      "dueDate": "2026-04-15",
+      "status": "Paid"
+    },
+    {
+      "id": "inv4",
+      "jobId": "j7",
+      "customerId": "c7",
+      "amount": 220,
+      "issueDate": "2026-03-28",
+      "dueDate": "2026-04-11",
+      "status": "Sent"
+    },
+    {
+      "id": "inv5",
+      "jobId": "j8",
+      "customerId": "c8",
+      "amount": 600,
+      "issueDate": "2026-03-20",
+      "dueDate": "2026-04-03",
+      "status": "Paid"
+    }
+  ],
+  "metrics": {
+    "dailyRevenue": 1250,
+    "weeklyRevenue": 5400,
+    "monthlyRevenue": 22000,
+    "ytdRevenue": 65000,
+    "punctualityRate": 92,
+    "qcPassRate": 98,
+    "totalTechHours": 32,
+    "totalDriveTime": 4.5,
+    "billedVsActual": 95,
+    "upsellCount": 3
+  },
+  "availableTags": [
+    { "id": "vip",      "name": "VIP",          "color": "#a78bfa" },
+    { "id": "rush",     "name": "Rush",         "color": "#fb923c" },
+    { "id": "boomlift", "name": "Boom Lift",    "color": "#60a5fa" },
+    { "id": "highrise", "name": "High Rise",    "color": "#22d3ee" },
+    { "id": "callback", "name": "Callback",     "color": "#ef4444" },
+    { "id": "upsell",   "name": "Upsell",       "color": "#22c55e" }
+  ]
+}

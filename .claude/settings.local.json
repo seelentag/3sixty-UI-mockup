@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.app.json 2>&1 | Select-Object -First 60)",
+      "PowerShell(npx vite build 2>&1 | Select-Object -Last 30)",
+      "PowerShell(npx tsc -p tsconfig.app.json --noEmit 2>&1 | Select-Object -First 80)",
+      "PowerShell(npx tsc -p tsconfig.app.json --noEmit 2>&1)",
+      "PowerShell(npx vite build 2>&1 | Select-Object -Last 8)"
+    ]
+  }
+}
